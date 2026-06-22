@@ -79,4 +79,4 @@ Stand: 2026. Gemeindeverzeichnis basiert auf dem offiziellen BFS-Verzeichnis. Be
 
 ---
 
-Gepflegt von [Milk Interactive](https://milkinteractive.ch)
+Gepflegt von [Milk Interactive](https://milkinteractive.ch) — [hello@milkinteractive.ch](mailto:hello@milkinteractive.ch)
